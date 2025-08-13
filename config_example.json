@@ -1,0 +1,6 @@
+{
+    "config": {
+        "api_header": "required marvelrivalsapi.com key",
+        "bot_key": "discord bot token"
+    }
+}
